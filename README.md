@@ -68,6 +68,11 @@ Zustand was selected for global client state and async actions management due to
     Provides clean, decoupled, global state management perfectly scaled for this admin dashboard task without adding architectural bloat.
 
 ---
+## Environment Variables
+
+No environment variables are required for this project.
+
+The application uses the public DummyJSON API directly, so no API keys or `.env` configuration is needed.
 
 ## How to Run
 
